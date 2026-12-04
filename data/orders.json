@@ -1,0 +1,25 @@
+[
+    {
+        "id": "C1BB56B4",
+        "createdAt": "2026-12-04T17:38:40+00:00",
+        "customer": {
+            "name": "matet martin mading",
+            "email": "matetmartin5@gmail.com",
+            "address": "juba",
+            "city": "juba",
+            "postalCode": "00000",
+            "country": "South Sudan"
+        },
+        "items": [
+            {
+                "id": "little-black-bag",
+                "name": "Little Black Bag",
+                "unitPrice": 54,
+                "quantity": 1
+            }
+        ],
+        "subtotal": 54,
+        "shipping": 6.95,
+        "total": 60.95
+    }
+]
