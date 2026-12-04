@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Pursey - premium bags and purses for every occasion." />
+    <title>Pursey | Bags and Purses</title>
+    <link rel="stylesheet" href="static/css/style.css" />
+  </head>
+  <body>
+    <div class="announcement">Free delivery on orders over $100</div>
+
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Pursey home">
+        <span class="brand-mark">
+          <img src="static/img/shopping-bags.png" alt="" />
+        </span>
+        <span>Pursey</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="active" href="#home">Home</a>
+        <a href="#shop">Shop</a>
+        <a href="#collections">Collections</a>
+        <a href="#about">About</a>
+      </nav>
+
+      <button class="cart-button" id="cartButton" type="button" aria-label="Open shopping cart">
+        <span>Cart</span>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-content">
+          <p class="eyebrow">New Season 2026</p>
+          <h1>Carry your <em>story</em></h1>
+          <p class="hero-text">
+            Discover thoughtfully designed bags made to move beautifully through every part of your day.
+          </p>
+          <a class="primary-button" href="#shop">Explore collection <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="hero-image">
+          <span class="hero-badge">Made for every moment</span>
+          <img src="static/product-img/pexels-photo-1653222.jpeg" alt="Tan leather handbag" />
+        </div>
+      </section>
+
+      <section class="promise-bar" aria-label="Store benefits">
+        <div><strong>Free shipping</strong><span>On orders over $100</span></div>
+        <div><strong>Easy returns</strong><span>Within 30 days</span></div>
+        <div><strong>Secure checkout</strong><span>Protected payments</span></div>
+      </section>
+
+      <section class="shop-section" id="shop">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Curated for you</p>
+            <h2>Shop our favorites</h2>
+          </div>
+          <label class="search-box">
+            <span aria-hidden="true">⌕</span>
+            <input id="searchInput" type="search" placeholder="Search bags" aria-label="Search bags" />
+          </label>
+        </div>
+
+        <div class="category-filters" id="categoryFilters" aria-label="Product categories">
+          <button class="filter active" type="button" data-category="All">All</button>
+          <button class="filter" type="button" data-category="Tote">Totes</button>
+          <button class="filter" type="button" data-category="Crossbody">Crossbody</button>
+          <button class="filter" type="button" data-category="Clutch">Clutches</button>
+          <button class="filter" type="button" data-category="Backpack">Backpacks</button>
+        </div>
+
+        <div class="product-grid" id="productGrid"></div>
+        <p class="empty-state" id="emptyState" hidden>No bags matched your search.</p>
+      </section>
+
+      <section class="collection-section" id="collections">
+        <article class="collection-card collection-one">
+          <div>
+            <p>Elevated essentials</p>
+            <h2>The everyday edit</h2>
+            <a href="#shop">Shop totes →</a>
+          </div>
+        </article>
+        <article class="collection-card collection-two">
+          <div>
+            <p>Small but remarkable</p>
+            <h2>Evening favorites</h2>
+            <a href="#shop">Shop clutches →</a>
+          </div>
+        </article>
+      </section>
+
+      <section class="about-section" id="about">
+        <p class="eyebrow">The Pursey promise</p>
+        <h2>Beauty in every detail</h2>
+        <p>
+          Each Pursey bag is selected for its thoughtful craftsmanship, versatile shape,
+          and ability to bring quiet confidence to an everyday look.
+        </p>
+      </section>
+    </main>
+
+    <aside class="cart-drawer" id="cartDrawer" aria-hidden="true" aria-label="Shopping cart">
+      <div class="cart-header">
+        <div>
+          <p class="eyebrow">Your selection</p>
+          <h2>Shopping bag</h2>
+        </div>
+        <button class="icon-button" id="closeCart" type="button" aria-label="Close cart">×</button>
+      </div>
+      <div class="cart-items" id="cartItems"></div>
+      <div class="cart-footer" id="cartFooter">
+        <div class="subtotal"><span>Subtotal</span><strong id="cartSubtotal">$0.00</strong></div>
+        <p>Shipping and taxes calculated at checkout.</p>
+        <button class="checkout-button" id="checkoutButton" type="button">Proceed to checkout</button>
+      </div>
+    </aside>
+    <div class="overlay" id="overlay"></div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <dialog class="checkout-modal" id="checkoutModal">
+      <form id="checkoutForm">
+        <button class="icon-button modal-close" id="closeCheckout" type="button" aria-label="Close checkout">×</button>
+        <p class="eyebrow">Secure checkout</p>
+        <h2>Complete your order</h2>
+        <div class="checkout-summary" id="checkoutSummary"></div>
+        <label>Full name<input name="name" type="text" required autocomplete="name" /></label>
+        <label>Email address<input name="email" type="email" required autocomplete="email" /></label>
+        <label>Delivery address<input name="address" type="text" required autocomplete="street-address" /></label>
+        <button class="checkout-button" type="submit">Place order</button>
+      </form>
+    </dialog>
+
+    <script src="static/js/script.js"></script>
+  </body>
+</html>
